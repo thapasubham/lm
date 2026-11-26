@@ -21,3 +21,6 @@ cargo bootimage --target x86_64-lm.json
 ```sh
 qemu-system-x86_64 -drive format=raw,file=target/x86_64-lm/debug/bootimage-lm.bin
 ```
+### Resources I used to learn
+
+- https://os.phil-opp.com/freestanding-rust-binary/
